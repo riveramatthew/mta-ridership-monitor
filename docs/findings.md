@@ -1,7 +1,6 @@
 # Findings
 
-Checked against the live API on December 30, 2026. Rerun the queries before quoting
-these numbers, because recent counts get filled in.
+Checked against the live API on December 30, 2026.
 
 ## 1. 39 missing counts, in three groups
 

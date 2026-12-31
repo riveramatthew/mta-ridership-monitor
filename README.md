@@ -6,6 +6,20 @@ for quality problems, and shows the results in a dashboard.
 
 Independent project, not an official MTA product.
 
+## What it found (December 30, 2026)
+
+- **Congestion pricing data was 10 days old, but looked 7 days old.** Rows were
+  published through December 23, but the last actual count was December 20.
+- **The metadata lists the data as "Weekdays", but it covers every day,** weekends
+  included.
+- **39 counts are missing.** 32 are Staten Island Railway weekends in 2020 and 2021.
+
+Details and queries: [Findings](docs/findings.md)
+
+![Data quality tab](docs/dashboard.png)
+
+## How it works
+
 ```
 data.ny.gov API -> raw/ (untouched JSON) -> clean -> validate -> curated/ (Parquet) -> dashboard
                                                         |
@@ -16,6 +30,8 @@ If a critical check fails, the run exits with an error and the last good
 curated file stays in place.
 
 ## Run it
+
+Requires Python 3.10 or newer.
 
 ```bash
 python -m venv .venv
