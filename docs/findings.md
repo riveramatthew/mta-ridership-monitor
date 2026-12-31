@@ -17,8 +17,8 @@ was weekend data not collected, or lost?
 
 ## 2. The metadata says "Weekdays", but the data covers every day
 
-"Data Frequency" is listed as Weekdays. Each of the seven main modes has 2,494 rows,
-which is exactly the number of calendar days from March 1, 2020 to December 28, 2026.
+"Data Frequency" is listed as Weekdays. Each of the seven main modes has 2,495 rows,
+which is exactly the number of calendar days from March 1, 2020 to December 29, 2026.
 Saturdays and Sundays each have as many rows as weekdays, about 356 or 357.
 
 Suggested fix: change Data Frequency to Daily.
@@ -29,7 +29,7 @@ Suggested fix: change Data Frequency to Daily.
 
 | | Last row | Last real count | Age on December 30 |
 |---|---|---|---|
-| Seven main modes | December 28 | December 28 | 2 days |
+| Seven main modes | December 29 | December 29 | 1 day |
 | CBD and CRZ Entries | December 23 | December 20 | 10 days |
 
 A freshness check based on the last row would report 7 days, not 10.
