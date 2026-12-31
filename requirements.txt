@@ -1,0 +1,6 @@
+requests>=2.31
+pandas>=2.2
+pyarrow>=15
+streamlit>=1.60
+plotly>=5.20
+pytest>=8.0
