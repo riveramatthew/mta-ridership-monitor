@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-31T03:24:03+00:00",
+  "run_at": "2026-12-31T20:57:33+00:00",
   "published": true,
-  "pulled_since": null,
-  "rows_pulled": 18901,
+  "pulled_since": "2026-12-06",
+  "rows_pulled": 204,
   "rows_total": 18901,
   "counts_revised": 0,
   "checks": [
@@ -61,8 +61,8 @@
       "status": "warning",
       "message": "2 modes are late",
       "details": [
-        "CBD Entries: last count 2026-12-20, 10 days old",
-        "CRZ Entries: last count 2026-12-20, 10 days old"
+        "CBD Entries: last count 2026-12-20, 11 days old",
+        "CRZ Entries: last count 2026-12-20, 11 days old"
       ]
     }
   ],
@@ -70,63 +70,63 @@
     {
       "mode": "Subway",
       "status": "pass",
-      "days_old": 1,
+      "days_old": 2,
       "last_count": "2026-12-29",
       "last_row": "2026-12-29"
     },
     {
       "mode": "Bus",
       "status": "pass",
-      "days_old": 1,
+      "days_old": 2,
       "last_count": "2026-12-29",
       "last_row": "2026-12-29"
     },
     {
       "mode": "LIRR",
       "status": "pass",
-      "days_old": 1,
+      "days_old": 2,
       "last_count": "2026-12-29",
       "last_row": "2026-12-29"
     },
     {
       "mode": "MNR",
       "status": "pass",
-      "days_old": 1,
+      "days_old": 2,
       "last_count": "2026-12-29",
       "last_row": "2026-12-29"
     },
     {
       "mode": "SIR",
       "status": "pass",
-      "days_old": 1,
+      "days_old": 2,
       "last_count": "2026-12-29",
       "last_row": "2026-12-29"
     },
     {
       "mode": "AAR",
       "status": "pass",
-      "days_old": 1,
+      "days_old": 2,
       "last_count": "2026-12-29",
       "last_row": "2026-12-29"
     },
     {
       "mode": "BT",
       "status": "pass",
-      "days_old": 1,
+      "days_old": 2,
       "last_count": "2026-12-29",
       "last_row": "2026-12-29"
     },
     {
       "mode": "CBD Entries",
       "status": "warning",
-      "days_old": 10,
+      "days_old": 11,
       "last_count": "2026-12-20",
       "last_row": "2026-12-23"
     },
     {
       "mode": "CRZ Entries",
       "status": "warning",
-      "days_old": 10,
+      "days_old": 11,
       "last_count": "2026-12-20",
       "last_row": "2026-12-23"
     }
