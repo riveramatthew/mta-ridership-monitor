@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-31T20:57:33+00:00",
+  "run_at": "2027-01-01T21:22:40+00:00",
   "published": true,
   "pulled_since": "2026-12-06",
-  "rows_pulled": 204,
-  "rows_total": 18901,
-  "counts_revised": 0,
+  "rows_pulled": 219,
+  "rows_total": 18916,
+  "counts_revised": 52,
   "checks": [
     {
       "check": "types",
@@ -45,25 +45,16 @@
     {
       "check": "nulls",
       "status": "warning",
-      "message": "39 missing counts: 32 documented, 7 recent, 0 unexplained",
+      "message": "33 missing counts: 32 documented, 1 recent, 0 unexplained",
       "details": [
-        "2026-12-21 CBD Entries (recent)",
-        "2026-12-21 CRZ Entries (recent)",
-        "2026-12-22 CBD Entries (recent)",
-        "2026-12-22 CRZ Entries (recent)",
-        "2026-12-23 CBD Entries (recent)",
-        "2026-12-23 CRZ Entries (recent)",
         "2026-12-26 Bus (recent)"
       ]
     },
     {
       "check": "freshness",
-      "status": "warning",
-      "message": "2 modes are late",
-      "details": [
-        "CBD Entries: last count 2026-12-20, 11 days old",
-        "CRZ Entries: last count 2026-12-20, 11 days old"
-      ]
+      "status": "pass",
+      "message": "Every mode is up to date",
+      "details": []
     }
   ],
   "freshness": [
@@ -71,64 +62,64 @@
       "mode": "Subway",
       "status": "pass",
       "days_old": 2,
-      "last_count": "2026-12-29",
-      "last_row": "2026-12-29"
+      "last_count": "2026-12-30",
+      "last_row": "2026-12-30"
     },
     {
       "mode": "Bus",
       "status": "pass",
       "days_old": 2,
-      "last_count": "2026-12-29",
-      "last_row": "2026-12-29"
+      "last_count": "2026-12-30",
+      "last_row": "2026-12-30"
     },
     {
       "mode": "LIRR",
       "status": "pass",
       "days_old": 2,
-      "last_count": "2026-12-29",
-      "last_row": "2026-12-29"
+      "last_count": "2026-12-30",
+      "last_row": "2026-12-30"
     },
     {
       "mode": "MNR",
       "status": "pass",
       "days_old": 2,
-      "last_count": "2026-12-29",
-      "last_row": "2026-12-29"
+      "last_count": "2026-12-30",
+      "last_row": "2026-12-30"
     },
     {
       "mode": "SIR",
       "status": "pass",
       "days_old": 2,
-      "last_count": "2026-12-29",
-      "last_row": "2026-12-29"
+      "last_count": "2026-12-30",
+      "last_row": "2026-12-30"
     },
     {
       "mode": "AAR",
       "status": "pass",
       "days_old": 2,
-      "last_count": "2026-12-29",
-      "last_row": "2026-12-29"
+      "last_count": "2026-12-30",
+      "last_row": "2026-12-30"
     },
     {
       "mode": "BT",
       "status": "pass",
       "days_old": 2,
-      "last_count": "2026-12-29",
-      "last_row": "2026-12-29"
+      "last_count": "2026-12-30",
+      "last_row": "2026-12-30"
     },
     {
       "mode": "CBD Entries",
-      "status": "warning",
-      "days_old": 11,
-      "last_count": "2026-12-20",
-      "last_row": "2026-12-23"
+      "status": "pass",
+      "days_old": 5,
+      "last_count": "2026-12-27",
+      "last_row": "2026-12-27"
     },
     {
       "mode": "CRZ Entries",
-      "status": "warning",
-      "days_old": 11,
-      "last_count": "2026-12-20",
-      "last_row": "2026-12-23"
+      "status": "pass",
+      "days_old": 5,
+      "last_count": "2026-12-27",
+      "last_row": "2026-12-27"
     }
   ]
 }
